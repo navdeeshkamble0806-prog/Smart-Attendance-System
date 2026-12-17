@@ -1,0 +1,9 @@
+Flask
+opencv-python
+face-recognition
+pandas
+numpy
+requests
+pytz
+openpyxl
+Pillow
