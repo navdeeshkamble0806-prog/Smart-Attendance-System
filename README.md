@@ -144,3 +144,19 @@
 ‎
 ‎Developed as a B.Sc. Computer Science Project
 ‎
+## Project Images
+
+### 1. Hardware Setup
+![Hardware Setup](images/Hardware-Setup.jpg)
+
+### 2. LCD Display
+![LCD Display](images/LCD.jpg)
+
+### 3. Attendance Terminal
+![Attendance Terminal](images/Attendance-Terminal.jpg)
+
+### 4. Excel Attendance Output
+![Excel Attendance](images/Excel-Attendance.jpg)
+
+### 5. Unauthorized Access Detection
+![Unauthorized Access](images/Unauthorized-Access.jpg)
