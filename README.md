@@ -135,27 +135,27 @@ The system records attendance information in an Excel file, including:
 
 For unauthorized attempts, the system also stores the registered face and captured face images.
 
-Project Images
+## Project Images
 
-1. Hardware Setup
+### 1. Hardware Setup
 
-"Hardware Setup" (images/Hardware-Setup.jpg)
+![Hardware Setup](images/Hardware-Setup.jpg)
 
-2. LCD Display
+### 2. LCD Display
 
-"LCD Display" (images/LCD.jpg)
+![LCD Display](images/LCD.jpg)
 
-3. Attendance Terminal
+### 3. Attendance Terminal
 
-"Attendance Terminal" (images/Attendance-Terminal.jpg)
+![Attendance Terminal](images/Attendance-Terminal.jpg)
 
-4. Excel Attendance Output
+### 4. Excel Attendance Output
 
-"Excel Attendance" (images/Excel-Attendance.jpg)
+![Excel Attendance](images/Excel-Attendance.jpg)
 
-5. Unauthorized Access Detection
+### 5. Unauthorized Access Detection
 
-"Unauthorized Access" (images/Unauthorized-Access.jpg)
+![Unauthorized Access](images/Unauthorized-Access.jpg)
 
 Future Improvements
 
