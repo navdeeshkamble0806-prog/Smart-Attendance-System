@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Smart Attendance System - Private Data
+
+# Student information
+users.csv
+
+# Attendance records
+attendance.xlsx
+attendance*.xlsx
+
+# Registered student face images
+stored_faces/
+**/stored_faces/
+
+# Captured unauthorized access images
+scanned_faces/
+**/scanned_faces/
+
+# Wi-Fi credentials and private configuration
+.env
+.env.*
+!.env.example
+secrets.h
+secrets_private.h
+
+# IDE settings
+.vscode/
+.idea/
