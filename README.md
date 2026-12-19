@@ -2,7 +2,7 @@ Smart Attendance System
 
 An IoT-based Smart Attendance System using RFID, ESP8266, ESP32-CAM, Python, Flask, and Face Recognition.
 
-Project Overview
+## Project Overview
 
 The Smart Attendance System is designed to automate student attendance using RFID technology and face recognition.
 
@@ -12,7 +12,7 @@ If the face matches, attendance is marked automatically. If the face does not ma
 
 Attendance records, including date, time, and status, are stored in an Excel file.
 
-Technologies Used
+## Technologies Used
 
 Software
 
@@ -36,7 +36,7 @@ Hardware
 - 16x2 I2C LCD Display
 - Buzzer
 
-Main Features
+## Main Features
 
 - RFID-based student identification
 - Student information verification
@@ -48,7 +48,7 @@ Main Features
 - Excel-based attendance storage
 - Storage of registered and captured face images for unauthorized access records
 
-Working Process
+## Working Process
 
 1. A student scans an RFID card.
 2. ESP8266 reads the card UID.
@@ -61,8 +61,9 @@ Working Process
 9. For unauthorized attempts, the registered face and captured face images are saved.
 10. Attendance information and the corresponding status are stored in an Excel file.
 
-Project Structure
+## Project Structure
 
+```text
 Smart-Attendance-System/
 │
 ├── ESP8266/
@@ -82,8 +83,9 @@ Smart-Attendance-System/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+```
 
-Installation and Setup
+## Installation and Setup
 
 1. Clone the Repository
 
@@ -122,7 +124,7 @@ python app.py
 - The attendance status is recorded in Excel.
 - Unauthorized attempts are detected and their images are saved.
 
-Output
+## Output
 
 The system records attendance information in an Excel file, including:
 
@@ -157,13 +159,13 @@ For unauthorized attempts, the system also stores the registered face and captur
 
 ![Unauthorized Access](images/Unauthorized-Access.jpg)
 
-Future Improvements
+## Future Improvements
 
 - Web-based attendance dashboard
 - Cloud-based attendance storage
 - Admin login and student management
 - Improved reporting and attendance analytics
 
-Author
+## Author
 
 Developed as a B.Sc. Computer Science Project.
