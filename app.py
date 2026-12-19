@@ -16,7 +16,7 @@ from openpyxl.drawing.image import Image as XLImage
 
 # ================= CONFIG =================
 
-ESP32_CAM_URL = "http://192.168.43.236/capture"
+ESP32_CAM_URL = "http://ESP_32_CAM_IP/capture"
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
